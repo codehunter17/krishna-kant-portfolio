@@ -66,7 +66,7 @@ Custom images and AI-generated illustrations
 Contact
 -------
 GitHub: https://github.com/codehunter17  
-LinkedIn: (add your LinkedIn URL here)  
+LinkedIn: https://www.linkedin.com/in/krishna-kant-62b751230  
 Portfolio: https://codehunter17.github.io/krishna-kant-portfolio/
 
 
