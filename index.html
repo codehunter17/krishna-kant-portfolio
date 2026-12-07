@@ -7,8 +7,8 @@
 <meta name="description" content="Krishna Kant – AI & Data Engineer (MCA 2026, HBTU Kanpur). RAG pipelines, LLM apps, FastAPI, ML. Builder of NutriMama, a live maternal-health AI platform. Open to relocation anywhere in India." />
 <meta property="og:title" content="Krishna Kant – AI & Data Engineer" />
 <meta property="og:description" content="I build RAG pipelines and LLM products that real people use." />
-<meta property="og:image" content="images/krishna_profile.png" />
-<link rel="icon" href="images/krishna_profile.png" />
+<meta property="og:image" content="images/krishna.jpg" />
+<link rel="icon" href="images/krishna.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet" />
@@ -36,7 +36,7 @@ strong,b{font-weight:600}
 /* header: the Dimension intro, kept */
 #header{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:3rem 1rem}
 #header .logo{width:6.4rem;height:6.4rem;border:1px solid var(--line);border-radius:50%;padding:5px;background:rgba(14,18,32,.6)}
-#header .logo img{width:100%;height:100%;border-radius:50%;display:block}
+#header .logo img{width:100%;height:100%;border-radius:50%;display:block;object-fit:cover}
 #header .stem{width:1px;height:3.5rem;background:var(--line);transform-origin:top}
 #header .stem.up{transform-origin:bottom}
 #header .content{position:relative;padding:3rem 2rem;max-width:100%}
@@ -154,7 +154,7 @@ footer{text-align:center;padding:1rem 0 3rem;color:var(--dim);font-size:.8rem;le
 
 <div class="page">
 <header id="header">
-  <div class="logo"><img src="images/krishna_profile.png" alt="Krishna Kant" /></div>
+  <div class="logo"><img src="images/krishna.jpg" alt="Krishna Kant" /></div>
   <div class="stem"></div>
   <div class="content">
     <h1>Krishna Kant</h1>
@@ -222,9 +222,8 @@ footer{text-align:center;padding:1rem 0 3rem;color:var(--dim);font-size:.8rem;le
       <div>
         <h3>RAG pipelines at JHEX</h3>
         <p>End-to-end retrieval over FAISS and ChromaDB with metadata-aware chunking. Data ingestion got about 35% faster, and LangChain agent workflows shipped through CI/CD.</p>
-        <div class="stack"><span>FAISS</span><span>ChromaDB</span><span>LangChain</span></div>
-      </div>
-    </div>
+        <div class="stack"><span>FAISS</span><span>ChromaDB</span><span>LangChain</span></div></div><div><h3>vaani-ai</h3><p>Voice assistant that answers live and speaks with a lip-synced avatar, with streaming TTS and 4-layer guardrails.</p><div class="stack"><span>LLM</span><span>NLP</span><span>Machine learning</span></div></div><div><h3>sar2eo</h3><p>SAR-to-EO translation with a Pix2Pix conditional GAN: U-Net generator and PatchGAN discriminator turning Sentinel-1 SAR into Sentinel-2 RGB imagery.</p><div class="stack"><span>Python</span><span>GAN</span><span>Computer vision</span></div></div>
+      div>
   </article>
 
   <article id="experience">
@@ -343,7 +342,7 @@ footer{text-align:center;padding:1rem 0 3rem;color:var(--dim);font-size:.8rem;le
     {t:'RAG pipelines at JHEX', s:'FAISS and ChromaDB retrieval, metadata-aware chunking, LangChain agents, CI/CD', href:'#experience',
      tags:['RAG','FAISS','ChromaDB','Embeddings','LangChain','Agents','CI/CD','Search']},
     {t:'AI File Agent', s:'Parses PDF, Word, Excel and scans with OCR; FAISS semantic search behind FastAPI', href:'#work',
-     tags:['OCR','FAISS','Embeddings','Search','FastAPI']},
+     tags:['OCR','FAISS','Embeddings','Search','FastAPI']},{t:'vaani-ai voice assistant',s:'Live voice answers with a lip-synced avatar, streaming TTS and 4-layer guardrails',href:'#work',tags:['LLMs','Agents']},{t:'sar2eo SAR-to-EO translation',s:'Pix2Pix conditional GAN turning Sentinel-1 SAR into Sentinel-2 RGB imagery',href:'#work',tags:['YOLOv5','Edge AI']},
     {t:'Drishti AI smart glasses', s:'YOLOv5 + OCR on edge hardware, 12 FPS, latency halved by quantization', href:'#work',
      tags:['YOLOv5','Edge AI','Quantization','OCR']},
     {t:'NutriMama v1 analytics', s:'ETL over 2,000+ health records, XGBoost and CatBoost at 0.85 AUC', href:'#work',
